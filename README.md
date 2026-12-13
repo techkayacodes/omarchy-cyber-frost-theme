@@ -1,41 +1,48 @@
 # Cyber Frost — Omarchy OS Theme
 
-A frozen glacial-ice meets cyberpunk theme for [Omarchy](https://omarchy.org/), featuring animated cyberpunk glitch & pixelize-in/out wallpaper loops powered natively by Omarchy's wallpaper engine (`owe`).
+A frozen glacial-ice meets cyberpunk theme for [Omarchy](https://omarchy.org/), featuring a 24-second seamless cyberpunk glitch & pixelize animated wallpaper loop powered natively by Omarchy's wallpaper engine (`owe`).
 
 ![Cyber Frost Desktop Preview](preview.png)
 
 ## Animated Wallpaper Showcase
 
-The primary wallpaper (`1-cyber-frost.jpg`) pairs with a **12-second 1080p30 seamless video loop** (`backgrounds/loops/1-cyber-frost.mp4`) and a **2.5-second cryo-boot intro** (`backgrounds/intros/1-cyber-frost.mp4`):
+The primary wallpaper (`1-cyber-frost.jpg`) pairs with a **24-second 1080p30 seamless video loop** (`backgrounds/loops/1-cyber-frost.mp4`) and a **2.5-second cryo-boot intro** (`backgrounds/intros/1-cyber-frost.mp4`):
 
-- **Central OS Trio (Windows, Apple, Linux Tux):** Staggered cyberpunk glitch bursts with RGB chromatic aberration splits, horizontal scanline slicing, holographic edge scan sweeps, and micro-pixelation flicker.
-- **20 Glitching & Pixelizing Tech Icons:** Arranged in a balanced constellation around the OS trio, seamlessly cycling via coarse mosaic pixelize-in, holographic ice-embedded hold with HUD reticles, and cyberpunk glitch pixelize-out:
-  - **Programming Languages & Dev:** Python, Rust, TypeScript, JavaScript, Go, C++, Lua, GNU Bash, Neovim, Arch Linux
-  - **AI Brands & Models:** Claude, OpenAI, Google Gemini, Grok, DeepSeek, Ollama, Mistral AI, GitHub Copilot, Hugging Face, Meta
+- **Steady Central OS Trio (Windows, Apple, Linux Tux):** Anchored cleanly in the center of the frozen ice with staggered cyberpunk RGB chromatic aberration bursts, horizontal scanline slicing, holographic edge scan sweeps, and micro-pixel flicker.
+- **47 Roaming Tech, Programming & AI Icons:** Icons dynamically materialize in different regions across the entire open ice canvas (never fixed to one spot and never obstructing the central OS trio), glide smoothly across the frost with subtle micro-glitches and HUD lock-on corner reticles, then cyberpunk-glitch and pixelize out before the next icon spawns elsewhere:
+  - **Programming Languages:** Python, JavaScript, TypeScript, Rust, Go, C++, Java, Swift, Kotlin, Ruby, PHP, Lua, Zig, HTML5, CSS, GNU Bash
+  - **Frameworks, Tools & Cloud/DevOps:** Node.js, GitHub, Stack Overflow, React, Next.js, Vue.js, Vite, Bun, npm, GraphQL, Docker, Kubernetes, Git, Arch Linux, Neovim, VS Code, PostgreSQL, Redis, Cloudflare, Nvidia
+  - **AI Brands & Models:** Claude, OpenAI, Google Gemini, Grok, DeepSeek, Ollama, Mistral AI, GitHub Copilot, Hugging Face, Meta, Perplexity
 
-![Cyber Frost Animation Storyboard](animation-preview.jpg)
+![Cyber Frost Roaming Animation Storyboard](animation-preview.jpg)
 
 ## Included Backgrounds
 
-1. `1-cyber-frost.jpg` (+ `loops/1-cyber-frost.mp4` & `intros/1-cyber-frost.mp4`) — Animated cyber-frost OS, programming language, and AI model glitch loop
+1. `1-cyber-frost.jpg` (+ `loops/1-cyber-frost.mp4` & `intros/1-cyber-frost.mp4`) — 24s roaming cyber-frost animation with 47 glitching/pixelizing tech & AI icons around the steady OS trio
 2. `2-frozen-os-original.jpg` — Clean 1080p still of the frozen OS trio
 3. `3-glacial-cave.jpg` — Deep glacial blue ice cave alternate
 
 ## Installation
 
-Install directly in Omarchy with:
+Install directly in Omarchy:
 
 ```bash
 omarchy theme install https://github.com/techkayacodes/omarchy-cyber-frost-theme
 ```
 
-Switch to it anytime with:
+Apply the theme:
 
 ```bash
 omarchy theme set "Cyber Frost"
 ```
 
-Cycle between the animated and static backgrounds with:
+Keep the animated loop running continuously behind open windows:
+
+```bash
+omarchy theme bg set ~/.local/state/omarchy/current/theme/backgrounds/loops/1-cyber-frost.mp4
+```
+
+Cycle between backgrounds anytime:
 
 ```bash
 omarchy theme bg next
@@ -49,6 +56,7 @@ omarchy theme bg next
 | Foreground | `#DCF2F5` |
 | Accent | `#4BE3E8` |
 | Selection | `#1A3740` |
+| Muted | `#3C6470` |
 | Red | `#FF4D79` |
 | Yellow | `#F7D06B` |
 | Green | `#4EF2B2` |
